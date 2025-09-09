@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="register-page">
+    <div class="off-screen-menu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="signin.html" class="btn btn-primary">Sign in</a></li>
+            <li><a href="register.html" class="btn btn-secondary">Register</a></li>
+        </ul>
+    </div>
+
+    <nav>
+        <div class="ham-logo-container">
+            <div class="ham-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <a href="index.html" class="logo">Laroze</a>
+            <div class="cart-heart-container">
+                <a href="cart.html" class="cart-link"><i class='bx bx-cart'></i></a>
+                <a href="#" class="cart-link"><i class='bx bx-heart'></i    ></a>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li class="sign-in-li"><a href="signin.html" class="btn btn-primary">Sign in</a></li>
+            <li><a href="register.html" class="btn btn-secondary">Register</a></li>
+            <li><a href="cart.html" class="cart-link"><i class='bx bx-cart'></i></a></li>
+            <li><a href="#" class="cart-link"><i class='bx bx-heart'></i></a></li>
+        </ul>
+    </nav>
+
+    
+    <div class="container register-container">
+        <div class="register-form">
+            <form action="" target="_blank" method="post" enctype="application/x-www-form-urlencoded">
+
+                <label for="F-Name">First Name</label>
+                <input type="text" name="F-Name" id="F-Name" maxlength="20" required autocomplete="off">
+
+                <label for="L-Name">Last Name</label>
+                <input type="text" name="L-Name" id="L-Name" maxlength="20" required autocomplete="off">
+
+
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" value="" placeholder="example@gmail.com" minlength="3" maxlength="254" autocomplete="off" required>
+
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" minlength="8" maxlength="64" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" name="Phone" id="Phone" required autocomplete="off">
+
+                <input type="checkbox" name="Agree" value="Agreed-Polices" id="Agree" class="agree">
+                <label for="Agree" class="agree"><a href=""></a>read and agree on all polices</label>
+
+                <input type="submit" value="Register" class="register-button">
+                <p class="forgot-password"><a href="#">Forgot password?</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
